@@ -27,9 +27,9 @@
   },
   "homepage": "https://github.com/octodemo/list-org-secrets#readme",
   "dependencies": {
-    "@octokit/core": "^3.3.0",
-    "minimist": "^1.2.5",
-    "mocha": "^8.3.1",
-    "octokit": "^1.0.0-hello-world"
+    "@octokit/core": "^7.0.6",
+    "minimist": "^1.2.6",
+    "mocha": "^11.7.5",
+    "octokit": "^3.1.2"
   }
 }
